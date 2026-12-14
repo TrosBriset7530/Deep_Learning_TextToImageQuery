@@ -160,7 +160,7 @@ def build_query_matrices(species, encode, captions_by_label):
 def run(emb, split, labels, species, query_modes, k=K):
     """Hitung metrik untuk tiap (mode, split). Mengembalikan (ringkasan, detail)."""
     summaries, details = [], []
-    for sp_name in ("train", "test"):
+    for sp_name in ("train","val","test"):
         mask = split == sp_name
         pool_labels = labels[mask]
         if not mask.any() or set(pool_labels) <= {"unknown", ""}:
@@ -226,4 +226,5 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
