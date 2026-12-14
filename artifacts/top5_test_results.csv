@@ -1,0 +1,31 @@
+query,rank,score,filename,path
+a blue butterfly on a flower,1,0.35471606,Image_372.jpg,D:\A - Kuliah\Deep Learning\test\Image_372.jpg
+a blue butterfly on a flower,2,0.34504956,Image_841.jpg,D:\A - Kuliah\Deep Learning\test\Image_841.jpg
+a blue butterfly on a flower,3,0.34139392,Image_304.jpg,D:\A - Kuliah\Deep Learning\test\Image_304.jpg
+a blue butterfly on a flower,4,0.3404606,Image_1979.jpg,D:\A - Kuliah\Deep Learning\test\Image_1979.jpg
+a blue butterfly on a flower,5,0.33936346,Image_2221.jpg,D:\A - Kuliah\Deep Learning\test\Image_2221.jpg
+a yellow butterfly with black stripes,1,0.37458152,Image_1915.jpg,D:\A - Kuliah\Deep Learning\test\Image_1915.jpg
+a yellow butterfly with black stripes,2,0.36839694,Image_479.jpg,D:\A - Kuliah\Deep Learning\test\Image_479.jpg
+a yellow butterfly with black stripes,3,0.3662557,Image_2042.jpg,D:\A - Kuliah\Deep Learning\test\Image_2042.jpg
+a yellow butterfly with black stripes,4,0.36608613,Image_1077.jpg,D:\A - Kuliah\Deep Learning\test\Image_1077.jpg
+a yellow butterfly with black stripes,5,0.3642473,Image_1394.jpg,D:\A - Kuliah\Deep Learning\test\Image_1394.jpg
+an orange butterfly with black spots,1,0.38362232,Image_1869.jpg,D:\A - Kuliah\Deep Learning\test\Image_1869.jpg
+an orange butterfly with black spots,2,0.38330966,Image_872.jpg,D:\A - Kuliah\Deep Learning\test\Image_872.jpg
+an orange butterfly with black spots,3,0.37320346,Image_267.jpg,D:\A - Kuliah\Deep Learning\test\Image_267.jpg
+an orange butterfly with black spots,4,0.37262452,Image_659.jpg,D:\A - Kuliah\Deep Learning\test\Image_659.jpg
+an orange butterfly with black spots,5,0.37092412,Image_2503.jpg,D:\A - Kuliah\Deep Learning\test\Image_2503.jpg
+a black and white butterfly,1,0.37371814,Image_1400.jpg,D:\A - Kuliah\Deep Learning\test\Image_1400.jpg
+a black and white butterfly,2,0.36491904,Image_1597.jpg,D:\A - Kuliah\Deep Learning\test\Image_1597.jpg
+a black and white butterfly,3,0.36297315,Image_2771.jpg,D:\A - Kuliah\Deep Learning\test\Image_2771.jpg
+a black and white butterfly,4,0.36266053,Image_496.jpg,D:\A - Kuliah\Deep Learning\test\Image_496.jpg
+a black and white butterfly,5,0.36123586,Image_2359.jpg,D:\A - Kuliah\Deep Learning\test\Image_2359.jpg
+a butterfly with red markings on its wings,1,0.37821865,Image_49.jpg,D:\A - Kuliah\Deep Learning\test\Image_49.jpg
+a butterfly with red markings on its wings,2,0.37209308,Image_1542.jpg,D:\A - Kuliah\Deep Learning\test\Image_1542.jpg
+a butterfly with red markings on its wings,3,0.37146306,Image_1834.jpg,D:\A - Kuliah\Deep Learning\test\Image_1834.jpg
+a butterfly with red markings on its wings,4,0.36952204,Image_56.jpg,D:\A - Kuliah\Deep Learning\test\Image_56.jpg
+a butterfly with red markings on its wings,5,0.3658445,Image_795.jpg,D:\A - Kuliah\Deep Learning\test\Image_795.jpg
+a green butterfly on a leaf,1,0.3436558,Image_363.jpg,D:\A - Kuliah\Deep Learning\test\Image_363.jpg
+a green butterfly on a leaf,2,0.34214282,Image_86.jpg,D:\A - Kuliah\Deep Learning\test\Image_86.jpg
+a green butterfly on a leaf,3,0.3417822,Image_469.jpg,D:\A - Kuliah\Deep Learning\test\Image_469.jpg
+a green butterfly on a leaf,4,0.33991835,Image_1321.jpg,D:\A - Kuliah\Deep Learning\test\Image_1321.jpg
+a green butterfly on a leaf,5,0.33645403,Image_1826.jpg,D:\A - Kuliah\Deep Learning\test\Image_1826.jpg
